@@ -6,7 +6,7 @@
     "condition": {
       "metric": "precip_pctile_ratio",
       "op": ">=",
-      "value": 1.0,
+      "value": 1,
       "consecutive_days": 1
     },
     "business_impact": "A national delivery platform reports that consumer demand generally rises in colder or more inclement weather while fewer drivers are available, which it typically answers with incentive pay.",
@@ -418,7 +418,7 @@
     "condition": {
       "metric": "precip_pctile_ratio",
       "op": ">=",
-      "value": 2.0,
+      "value": 2,
       "consecutive_days": 1,
       "also": {
         "metric": "precip_in",
@@ -629,7 +629,7 @@
     "condition": {
       "metric": "precip_pctile_ratio",
       "op": ">=",
-      "value": 2.0,
+      "value": 2,
       "consecutive_days": 1,
       "also": {
         "metric": "max_temp_f",
