@@ -9,8 +9,8 @@
       "value": 1,
       "consecutive_days": 1
     },
-    "business_impact": "A national delivery platform reports that consumer demand generally rises in colder or more inclement weather while fewer drivers are available, which it typically answers with incentive pay.",
-    "story_seed": "Rain or snow as heavy as {metro}'s wettest few days in a typical year is in the forecast — a Weather Company meteorologist on the timing, for anyone planning around delivery and takeout",
+    "business_impact": "A national delivery platform reports that consumer demand generally rises in more inclement weather while fewer drivers are available, which it typically answers with incentive pay.",
+    "story_seed": "A day as wet as {metro}'s wettest few days in a typical year is in the forecast — a Weather Company meteorologist on the timing, for anyone planning around delivery and takeout",
     "audiences": [
       "retail trade press",
       "tech press",
@@ -336,7 +336,7 @@
         "value": 10
       }
     },
-    "business_impact": "An auto parts retailer says very hot or very cold weather can raise sales by causing parts to fail.",
+    "business_impact": "An auto parts retailer says very cold weather can raise sales by causing parts to fail.",
     "story_seed": "A hard freeze is forecast for {metro}, with lows of 10°F or colder — a Weather Company meteorologist on overnight lows and how long the cold holds",
     "audiences": [
       "local TV business desks",
@@ -727,7 +727,7 @@
         "value": 95
       }
     },
-    "business_impact": "An auto parts retailer says very hot or very cold weather can raise sales by causing parts to fail.",
+    "business_impact": "An auto parts retailer says very hot weather can raise sales by causing parts to fail.",
     "story_seed": "A multi-day stretch of unusual heat, with highs of 95°F or more, is forecast for {metro} — a Weather Company meteorologist on peak temperatures and when relief arrives",
     "audiences": [
       "automotive press",
@@ -782,7 +782,7 @@
       "value": 0.25,
       "consecutive_days": 5
     },
-    "business_impact": "An auto parts retailer says extended periods of rain and winter precipitation can hold down store traffic, and that drivers tend to put off elective maintenance in rainy weather.",
+    "business_impact": "An auto parts retailer says extended wet stretches can hold down store traffic or lead drivers to put off elective maintenance.",
     "story_seed": "A long wet stretch is forecast for {metro} — a Weather Company meteorologist on when it finally dries out",
     "audiences": [
       "automotive press",
@@ -1057,7 +1057,7 @@
         "value": 50
       }
     },
-    "business_impact": "A powersports maker says excessive rain, including from hurricanes and other severe storms, may hurt sales of its off-road vehicles and boats during rainy seasons.",
+    "business_impact": "A powersports maker says excessive rain may hurt sales of its off-road vehicles and boats during rainy seasons.",
     "story_seed": "A long wet stretch is forecast for {metro} in the riding and boating season — a Weather Company meteorologist on when it dries out",
     "audiences": [
       "business press",
@@ -1089,7 +1089,7 @@
         "value": 75
       }
     },
-    "business_impact": "A pool and spa supply retailer says unseasonably cool weather or significant rainfall during the peak pool season has in the past reduced, and can reduce, chemical use in pools and spas and lower purchases of its products.",
+    "business_impact": "A pool and spa supply retailer says unseasonably cool weather during the peak pool season has in the past reduced, and can reduce, chemical use in pools and spas and lower purchases of its products.",
     "story_seed": "A cool stretch is forecast for {metro} in the middle of pool season — a Weather Company meteorologist on how long it lasts and when warmth returns",
     "audiences": [
       "retail trade press",
