@@ -21,7 +21,7 @@
       "05-01",
       "09-30"
     ],
-    "base_weight": 0.8,
+    "base_weight": 0.85,
     "evidence": {
       "source": "National Weather Service, \"Heat Safety Tips and Resources\"",
       "url": "https://www.weather.gov/safety/heat"
