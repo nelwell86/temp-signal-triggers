@@ -533,13 +533,13 @@
     "industry": "sports",
     "entity": "football and outdoor kicking games",
     "condition": {
-      "metric": "max_wind_mph",
+      "metric": "mean_wind_mph",
       "op": ">=",
-      "value": 15,
+      "value": 16,
       "consecutive_days": 1
     },
-    "business_impact": "Sustained wind of 15 mph or more can make kicking and long passes harder to control in outdoor football games.",
-    "story_seed": "Sustained winds of 15 mph or more are forecast for {metro} during football season — a Weather Company meteorologist on wind speed, direction and gusts around game time",
+    "business_impact": "Wind averaging 16 mph or more through the day can make kicking and long passes harder to control in outdoor football games.",
+    "story_seed": "Winds averaging 16 mph or more through the day are forecast for {metro} during football season — a Weather Company meteorologist on wind speed, direction and gusts around game time",
     "audiences": [
       "local sports desks",
       "college sports press"
